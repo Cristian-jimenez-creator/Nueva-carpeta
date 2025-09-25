@@ -1,0 +1,1 @@
+# iniciando pruebas con vs para mandar carpetas a git
